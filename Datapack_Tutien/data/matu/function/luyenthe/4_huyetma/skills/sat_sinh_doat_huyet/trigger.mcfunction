@@ -5,6 +5,7 @@ execute if entity @s[tag=luyenthe5] if items entity @s weapon.mainhand *[custom_
 execute if entity @s[tag=luyenthe6] if items entity @s weapon.mainhand *[custom_data~{matu_weapon:"huyet_da_kiem"}] run function matu:luyenthe/4_huyetma/skills/huyet_nguyet_tram_thien/hap_huyet_proc
 execute if entity @s[tag=luyenthe7] if items entity @s weapon.mainhand *[custom_data~{matu_weapon:"huyet_da_kiem"}] run function matu:luyenthe/4_huyetma/skills/huyet_nguyet_tram_thien/hap_huyet_proc
 execute if entity @s[tag=luyenthe8] if items entity @s weapon.mainhand *[custom_data~{matu_weapon:"huyet_da_kiem"}] run function matu:luyenthe/4_huyetma/skills/huyet_nguyet_tram_thien/hap_huyet_proc
+execute if entity @s[tag=luyenthe9] if items entity @s weapon.mainhand *[custom_data~{matu_weapon:"huyet_da_kiem"}] run function matu:luyenthe/4_huyetma/skills/huyet_nguyet_tram_thien/hap_huyet_proc
 execute if entity @s[gamemode=creative] if items entity @s weapon.mainhand *[custom_data~{matu_weapon:"huyet_da_kiem"}] run function matu:luyenthe/4_huyetma/skills/huyet_nguyet_tram_thien/hap_huyet_proc
 
 # 1. Âm thanh và hiệu ứng bùng nổ Ma Huyết

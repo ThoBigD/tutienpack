@@ -56,8 +56,8 @@ execute as @a if items entity @s weapon.* *[custom_model_data~{strings:["van_hon
 execute as @a[tag=vanhon_holding,scores={rightclick=1..}] at @s if entity @e[type=interaction,tag=vanhon_banner_interaction,distance=..5] run scoreboard players set @s rightclick 0
 
 # Canh bao neu nguoi choi chua dat Luyen The Tang 4 tro len (va khong phai Creative)
-execute as @a[tag=vanhon_holding,scores={rightclick=1..},gamemode=!creative,tag=!luyenthe4,tag=!luyenthe5,tag=!luyenthe6,tag=!luyenthe7,tag=!luyenthe8] run tellraw @s ["",{"text":"[Vạn Hồn Phiên] ","color":"dark_purple","bold":true},{"text":"Cần đột phá Luyện Thể Tầng 4 (Huyết Ma) trở lên để khống chế và sử dụng pháp bảo này!","color":"red"}]
-execute as @a[tag=vanhon_holding,scores={rightclick=1..},gamemode=!creative,tag=!luyenthe4,tag=!luyenthe5,tag=!luyenthe6,tag=!luyenthe7,tag=!luyenthe8] run scoreboard players set @s rightclick 0
+execute as @a[tag=vanhon_holding,scores={rightclick=1..},gamemode=!creative,tag=!luyenthe4,tag=!luyenthe5,tag=!luyenthe6,tag=!luyenthe7,tag=!luyenthe8,tag=!luyenthe9] run tellraw @s ["",{"text":"[Vạn Hồn Phiên] ","color":"dark_purple","bold":true},{"text":"Cần đột phá Luyện Thể Tầng 4 (Huyết Ma) trở lên để khống chế và sử dụng pháp bảo này!","color":"red"}]
+execute as @a[tag=vanhon_holding,scores={rightclick=1..},gamemode=!creative,tag=!luyenthe4,tag=!luyenthe5,tag=!luyenthe6,tag=!luyenthe7,tag=!luyenthe8,tag=!luyenthe9] run scoreboard players set @s rightclick 0
 
 # Xu ly cam co danh cho nguoi choi tu Tang 4 tro len hoac Creative mode (khi khong co cooldown)
 execute as @a[tag=vanhon_holding,scores={rightclick=1..},gamemode=creative] unless score @s vanhon_deploy_cd matches 1.. at @s run function matu:phap_bao/van_hon_phien/banner/deploy
@@ -66,6 +66,7 @@ execute as @a[tag=vanhon_holding,scores={rightclick=1..},tag=luyenthe5] unless s
 execute as @a[tag=vanhon_holding,scores={rightclick=1..},tag=luyenthe6] unless score @s vanhon_deploy_cd matches 1.. at @s run function matu:phap_bao/van_hon_phien/banner/deploy
 execute as @a[tag=vanhon_holding,scores={rightclick=1..},tag=luyenthe7] unless score @s vanhon_deploy_cd matches 1.. at @s run function matu:phap_bao/van_hon_phien/banner/deploy
 execute as @a[tag=vanhon_holding,scores={rightclick=1..},tag=luyenthe8] unless score @s vanhon_deploy_cd matches 1.. at @s run function matu:phap_bao/van_hon_phien/banner/deploy
+execute as @a[tag=vanhon_holding,scores={rightclick=1..},tag=luyenthe9] unless score @s vanhon_deploy_cd matches 1.. at @s run function matu:phap_bao/van_hon_phien/banner/deploy
 
 # Reset score rightclick sau khi da xu ly
 scoreboard players set @a[tag=vanhon_holding,scores={rightclick=1..}] rightclick 0

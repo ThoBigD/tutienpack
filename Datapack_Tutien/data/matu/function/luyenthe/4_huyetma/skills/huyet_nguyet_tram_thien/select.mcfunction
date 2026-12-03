@@ -2,7 +2,7 @@
 mtuns huyetdakiem_idle
 # 1. Đánh dấu người chơi đang cầm Huyết Dạ Kiếm trên tay chính
 tag @s add matu_holding_huyetdakiem
-execute as @s[gamemode=!creative,tag=!luyenthe5,tag=!luyenthe6,tag=!luyenthe7,tag=!luyenthe8] run tellraw @s ["",{"text":"[Huyết Dạ Kiếm] ","color":"dark_red","bold":true},{"text":"Cần đột phá Luyện Thể Tầng 5 (Ma Giáp) trở lên để khống chế và sử dụng ma kiếm này!","color":"red"}]
+execute as @s[gamemode=!creative,tag=!luyenthe5,tag=!luyenthe6,tag=!luyenthe7,tag=!luyenthe8,tag=!luyenthe9] run tellraw @s ["",{"text":"[Huyết Dạ Kiếm] ","color":"dark_red","bold":true},{"text":"Cần đột phá Luyện Thể Tầng 5 (Ma Giáp) trở lên để khống chế và sử dụng ma kiếm này!","color":"red"}]
 
 # 2. Khởi tạo điểm Ma Công và Kiếm Khí nếu người chơi chưa có điểm
 scoreboard players add @s matu_macong 0

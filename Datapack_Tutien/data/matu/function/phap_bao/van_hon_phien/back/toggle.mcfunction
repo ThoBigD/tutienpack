@@ -5,10 +5,10 @@ execute if entity @s[tag=vanhon_back_equipped] run function matu:phap_bao/van_ho
 execute if entity @s[tag=vanhon_just_unequipped] run return run tag @s remove vanhon_just_unequipped
 
 # 2. Kiem tra canh gioi: Yeu cau Luyen The Tang 4 tro len (hoac Creative mode)
-execute as @s[gamemode=!creative,tag=!luyenthe4,tag=!luyenthe5,tag=!luyenthe6,tag=!luyenthe7,tag=!luyenthe8] run item replace entity @s weapon.mainhand from entity @s weapon.offhand
-execute as @s[gamemode=!creative,tag=!luyenthe4,tag=!luyenthe5,tag=!luyenthe6,tag=!luyenthe7,tag=!luyenthe8] run item replace entity @s weapon.offhand with minecraft:air
-execute as @s[gamemode=!creative,tag=!luyenthe4,tag=!luyenthe5,tag=!luyenthe6,tag=!luyenthe7,tag=!luyenthe8] run tellraw @s ["",{"text":"[Vạn Hồn Phiên] ","color":"dark_purple","bold":true},{"text":"Cần đột phá Luyện Thể Tầng 4 (Huyết Ma) trở lên để khống chế và sử dụng pháp bảo này!","color":"red"}]
-execute as @s[gamemode=!creative,tag=!luyenthe4,tag=!luyenthe5,tag=!luyenthe6,tag=!luyenthe7,tag=!luyenthe8] run return 0
+execute as @s[gamemode=!creative,tag=!luyenthe4,tag=!luyenthe5,tag=!luyenthe6,tag=!luyenthe7,tag=!luyenthe8,tag=!luyenthe9] run item replace entity @s weapon.mainhand from entity @s weapon.offhand
+execute as @s[gamemode=!creative,tag=!luyenthe4,tag=!luyenthe5,tag=!luyenthe6,tag=!luyenthe7,tag=!luyenthe8,tag=!luyenthe9] run item replace entity @s weapon.offhand with minecraft:air
+execute as @s[gamemode=!creative,tag=!luyenthe4,tag=!luyenthe5,tag=!luyenthe6,tag=!luyenthe7,tag=!luyenthe8,tag=!luyenthe9] run tellraw @s ["",{"text":"[Vạn Hồn Phiên] ","color":"dark_purple","bold":true},{"text":"Cần đột phá Luyện Thể Tầng 4 (Huyết Ma) trở lên để khống chế và sử dụng pháp bảo này!","color":"red"}]
+execute as @s[gamemode=!creative,tag=!luyenthe4,tag=!luyenthe5,tag=!luyenthe6,tag=!luyenthe7,tag=!luyenthe8,tag=!luyenthe9] run return 0
 
 # 3. Neu hop le -> Deo len lung trong 10 giay
 tag @s add vanhon_back_equipped

@@ -1,8 +1,8 @@
 # ==================== ĐIỀU KHIỂN MA KIẾM THEO TRẠNG THÁI ====================
 
-# 1. Nhận diện chính xác thực thể kiếm và giá đỡ thuộc về người chơi này qua UUID
-$execute as @e[tag=ma_kiem_display] if data entity @s data{owner_uuid:"$(player_profile)"} run tag @s add this_player_sword
-$execute as @e[tag=ma_kiem_carrier] if data entity @s data{owner_uuid:"$(player_profile)"} run tag @s add this_player_carrier
+# 1. Nhận diện kiếm/giá đỡ bằng UID do player_tick gán
+
+
 
 # 2. Đảm bảo trạng thái ban đầu luôn hợp lệ (0: hộ thể bên cạnh, 1: xuất kích tấn công, 2: quay về)
 execute unless score @s MaTu_SwordState matches 1..2 run scoreboard players set @s MaTu_SwordState 0

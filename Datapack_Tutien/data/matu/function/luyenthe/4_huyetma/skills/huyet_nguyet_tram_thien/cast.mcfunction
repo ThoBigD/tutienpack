@@ -1,9 +1,9 @@
 # ==================== KÍCH HOẠT: HUYẾT NGUYỆT TRẢM THIÊN ====================
 
 # 0. Kiểm tra cảnh giới: Yêu cầu Luyện Thể Tầng 5 (Ma Giáp) trở lên (hoặc Creative)
-execute as @s[gamemode=!creative,tag=!luyenthe5,tag=!luyenthe6,tag=!luyenthe7,tag=!luyenthe8] run tellraw @s ["",{"text":"[Huyết Dạ Kiếm] ","color":"dark_red","bold":true},{"text":"Cần đột phá Luyện Thể Tầng 5 (Ma Giáp) trở lên để khống chế và sử dụng ma kiếm này!","color":"red"}]
-execute as @s[gamemode=!creative,tag=!luyenthe5,tag=!luyenthe6,tag=!luyenthe7,tag=!luyenthe8] run scoreboard players set @s rightclick 0
-execute as @s[gamemode=!creative,tag=!luyenthe5,tag=!luyenthe6,tag=!luyenthe7,tag=!luyenthe8] run return 0
+execute as @s[gamemode=!creative,tag=!luyenthe5,tag=!luyenthe6,tag=!luyenthe7,tag=!luyenthe8,tag=!luyenthe9] run tellraw @s ["",{"text":"[Huyết Dạ Kiếm] ","color":"dark_red","bold":true},{"text":"Cần đột phá Luyện Thể Tầng 5 (Ma Giáp) trở lên để khống chế và sử dụng ma kiếm này!","color":"red"}]
+execute as @s[gamemode=!creative,tag=!luyenthe5,tag=!luyenthe6,tag=!luyenthe7,tag=!luyenthe8,tag=!luyenthe9] run scoreboard players set @s rightclick 0
+execute as @s[gamemode=!creative,tag=!luyenthe5,tag=!luyenthe6,tag=!luyenthe7,tag=!luyenthe8,tag=!luyenthe9] run return 0
 execute if entity @s[tag=matu_off_tramthien] run tellraw @s ["",{"text":"[Huyết Nguyệt Trảm Thiên] ","color":"dark_red","bold":true},{"text":"Kỹ năng đang tắt trong bảng tầng 5.","color":"red"}]
 execute if entity @s[tag=matu_off_tramthien] run scoreboard players set @s rightclick 0
 execute if entity @s[tag=matu_off_tramthien] run return 0

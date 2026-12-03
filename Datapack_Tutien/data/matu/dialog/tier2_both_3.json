@@ -5,7 +5,7 @@
     "color": "dark_red",
     "bold": true
   },
-  "columns": 1,
+  "columns": 2,
   "can_close_with_escape": true,
   "actions": [
     {
@@ -15,16 +15,16 @@
         "color": "red",
         "bold": true
       },
-      "width": 360
+      "width": 180
     },
     {
       "id": "toggle_ngukiem",
       "label": {
-        "text": "[ ĐANG TẮT",
+        "text": "[ ĐANG TẮT ]",
         "color": "red",
         "bold": true
       },
-      "width": 360,
+      "width": 180,
       "action": {
         "type": "run_command",
         "command": "/trigger toggle_ngukiem"
@@ -37,16 +37,16 @@
         "color": "gold",
         "bold": true
       },
-      "width": 360
+      "width": 180
     },
     {
       "id": "toggle_bocpha",
       "label": {
-        "text": "[ ĐANG TẮT",
+        "text": "[ ĐANG TẮT ]",
         "color": "red",
         "bold": true
       },
-      "width": 360,
+      "width": 180,
       "action": {
         "type": "run_command",
         "command": "/trigger toggle_bocpha"
@@ -58,7 +58,7 @@
         "text": "⬅ Về danh sách tầng",
         "color": "gray"
       },
-      "width": 360,
+      "width": 180,
       "action": {
         "type": "run_command",
         "command": "/trigger matu_menu"

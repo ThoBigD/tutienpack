@@ -1,8 +1,8 @@
 # ==================== THỰC THI THU HỒI MA KIẾM VỀ TAY CHỦ NHÂN (UUID) ====================
 
 # 1. Nhận diện giá đỡ và kiếm bay của người chơi này theo UUID
-$execute as @e[tag=ma_kiem_carrier] if data entity @s data{owner_uuid:"$(player_profile)"} run tag @s add this_player_carrier
-$execute as @e[tag=ma_kiem_display] if data entity @s data{owner_uuid:"$(player_profile)"} run tag @s add this_player_sword
+execute as @e[tag=ma_kiem_carrier] if score @s matu_sword_id = #current_kiem_khi_owner matu_uid run tag @s add this_player_carrier
+execute as @e[tag=ma_kiem_display] if score @s matu_sword_id = #current_kiem_khi_owner matu_uid run tag @s add this_player_sword
 
 # 2. Trả lại chính xác thanh kiếm vào tay chính của người chơi
 item replace entity @s weapon.mainhand from entity @e[tag=this_player_carrier,limit=1] weapon.mainhand

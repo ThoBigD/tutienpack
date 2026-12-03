@@ -21,6 +21,9 @@ execute if entity @s[tag=luyenthe7] run function matu:luyenthe/5_magiap/parry/ch
 execute if entity @s[tag=luyenthe8] run function matu:luyenthe/5_magiap/parry/check
 execute if entity @s[tag=luyenthe9] run function matu:luyenthe/5_magiap/parry/check
 execute at @s[tag=luyenthe6] run function matu:luyenthe/6_satthan/active/tick
+execute at @s[tag=luyenthe7] run function matu:luyenthe/6_satthan/active/tick
+execute at @s[tag=luyenthe8] run function matu:luyenthe/6_satthan/active/tick
+execute at @s[tag=luyenthe9] run function matu:luyenthe/6_satthan/active/tick
 execute at @s[tag=luyenthe7] run function matu:luyenthe/6_satthan/active/input_tick
 execute at @s[tag=luyenthe8] run function matu:luyenthe/6_satthan/active/input_tick
 

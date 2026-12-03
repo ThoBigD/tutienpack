@@ -1,7 +1,7 @@
 # ==================== TICK NGUOI CHOI TRANG BI CO SAU LUNG ====================
 
 # 1. Kiem tra canh gioi: Neu mat canh gioi -> Thao co va hoan tra vat pham
-execute as @s[gamemode=!creative,tag=!luyenthe4,tag=!luyenthe5,tag=!luyenthe6,tag=!luyenthe7,tag=!luyenthe8] run function matu:phap_bao/van_hon_phien/back/unequip
+execute as @s[gamemode=!creative,tag=!luyenthe4,tag=!luyenthe5,tag=!luyenthe6,tag=!luyenthe7,tag=!luyenthe8,tag=!luyenthe9] run function matu:phap_bao/van_hon_phien/back/unequip
 
 # 2. Khoa vi tri model la co o ngay sau lung nguoi choi
 scoreboard players operation #current_owner_uid matu_uid = @s matu_uid

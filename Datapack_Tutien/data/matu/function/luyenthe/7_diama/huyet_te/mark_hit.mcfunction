@@ -1,6 +1,6 @@
 # Called as the attacker by player_hurt_entity. Create a unique owner ID if needed.
-execute unless entity @s[tag=luyenthe7] run advancement revoke @s only matu:combat/huyet_te_mark
-execute unless entity @s[tag=luyenthe7] run return 0
+execute unless entity @s[tag=luyenthe7] unless entity @s[tag=luyenthe8] unless entity @s[tag=luyenthe9] run advancement revoke @s only matu:combat/huyet_te_mark
+execute unless entity @s[tag=luyenthe7] unless entity @s[tag=luyenthe8] unless entity @s[tag=luyenthe9] run return 0
 execute unless entity @s[tag=matu_off_huyette] unless score @s matu_huyette_cooldown matches 1.. run tag @s add matu_huyette_can_mark
 execute unless entity @s[tag=matu_huyette_can_mark] run advancement revoke @s only matu:combat/huyet_te_mark
 execute unless entity @s[tag=matu_huyette_can_mark] run return 0

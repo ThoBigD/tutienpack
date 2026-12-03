@@ -79,10 +79,13 @@ execute if entity @s[tag=luyenthe7] run data modify storage matu:actionbar mc_su
 execute if entity @s[tag=luyenthe8] run data modify storage matu:actionbar mc_prefix set value " | Ma Công: "
 execute if entity @s[tag=luyenthe8] run execute store result storage matu:actionbar mc_val int 1 run scoreboard players get @s matu_macong
 execute if entity @s[tag=luyenthe8] run data modify storage matu:actionbar mc_suffix set value " Điểm"
+execute if entity @s[tag=luyenthe9] run data modify storage matu:actionbar mc_prefix set value " | Ma Công: "
+execute if entity @s[tag=luyenthe9] run execute store result storage matu:actionbar mc_val int 1 run scoreboard players get @s matu_macong
+execute if entity @s[tag=luyenthe9] run data modify storage matu:actionbar mc_suffix set value " Điểm"
 
-execute unless entity @s[tag=luyenthe4] unless entity @s[tag=luyenthe5] unless entity @s[tag=luyenthe6] unless entity @s[tag=luyenthe7] unless entity @s[tag=luyenthe8] if items entity @s weapon.mainhand *[custom_data~{matu_weapon:"huyet_da_kiem"}] run data modify storage matu:actionbar mc_prefix set value " | Ma Công: "
-execute unless entity @s[tag=luyenthe4] unless entity @s[tag=luyenthe5] unless entity @s[tag=luyenthe6] unless entity @s[tag=luyenthe7] unless entity @s[tag=luyenthe8] if items entity @s weapon.mainhand *[custom_data~{matu_weapon:"huyet_da_kiem"}] run execute store result storage matu:actionbar mc_val int 1 run scoreboard players get @s matu_macong
-execute unless entity @s[tag=luyenthe4] unless entity @s[tag=luyenthe5] unless entity @s[tag=luyenthe6] unless entity @s[tag=luyenthe7] unless entity @s[tag=luyenthe8] if items entity @s weapon.mainhand *[custom_data~{matu_weapon:"huyet_da_kiem"}] run data modify storage matu:actionbar mc_suffix set value " Điểm"
+execute unless entity @s[tag=luyenthe4] unless entity @s[tag=luyenthe5] unless entity @s[tag=luyenthe6] unless entity @s[tag=luyenthe7] unless entity @s[tag=luyenthe8] unless entity @s[tag=luyenthe9] if items entity @s weapon.mainhand *[custom_data~{matu_weapon:"huyet_da_kiem"}] run data modify storage matu:actionbar mc_prefix set value " | Ma Công: "
+execute unless entity @s[tag=luyenthe4] unless entity @s[tag=luyenthe5] unless entity @s[tag=luyenthe6] unless entity @s[tag=luyenthe7] unless entity @s[tag=luyenthe8] unless entity @s[tag=luyenthe9] if items entity @s weapon.mainhand *[custom_data~{matu_weapon:"huyet_da_kiem"}] run execute store result storage matu:actionbar mc_val int 1 run scoreboard players get @s matu_macong
+execute unless entity @s[tag=luyenthe4] unless entity @s[tag=luyenthe5] unless entity @s[tag=luyenthe6] unless entity @s[tag=luyenthe7] unless entity @s[tag=luyenthe8] unless entity @s[tag=luyenthe9] if items entity @s weapon.mainhand *[custom_data~{matu_weapon:"huyet_da_kiem"}] run data modify storage matu:actionbar mc_suffix set value " Điểm"
 
 # Pháp Bảo Vạn Hồn Phiên (Khi cầm trên tay chính hiển thị số hồn đã thu nạp)
 execute if items entity @s weapon.mainhand brush[custom_data={matu_weapon:"van_hon_phien"}] run data modify storage matu:actionbar mc_prefix set value " | Vạn Hồn: "
