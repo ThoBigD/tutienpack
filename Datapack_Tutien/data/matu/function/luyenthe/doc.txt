@@ -1,0 +1,10 @@
+# Cảnh giới Luyện Thể Ma Tu
+
+| Tầng | Danh xưng | Ý nghĩa |
+|---:|---|---|
+| 4 | Huyết Ma | Thay máu phàm nhân bằng ma huyết, hồi phục nhanh và nối liền gân cốt. |
+| 5 | Ma Giáp | Ma khí hóa giáp, tăng sức chống chịu trước vũ khí và nguyên tố. |
+| 6 | Sát Thần | Dung hợp sát khí chiến trường, mở kỹ năng cơ động và double jump. |
+| 7 | Địa Ma | Dùng Huyết Tế để hoán đổi sinh mệnh với mục tiêu đã đánh dấu. |
+| 8 | Thiên Ma | Nhục thân thoát phàm, tăng sức chống chịu và phục hồi. |
+| 9 | Tạo Hóa Hư Vô | Cảnh giới cuối, tái sinh và hồi phục Ma Khí mạnh hơn. |

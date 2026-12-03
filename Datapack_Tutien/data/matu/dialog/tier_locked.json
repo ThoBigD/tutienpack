@@ -1,0 +1,30 @@
+{
+  "type": "multi_action",
+  "title": {
+    "text": "KỸ NĂNG CHƯA MỞ",
+    "color": "red",
+    "bold": true
+  },
+  "columns": 1,
+  "can_close_with_escape": true,
+  "actions": [
+    {
+      "id": "info",
+      "label": {
+        "text": "Chưa đạt tầng hoặc chưa mở khóa kỹ năng bằng đan dược.",
+        "color": "yellow"
+      }
+    },
+    {
+      "id": "back",
+      "label": {
+        "text": "⬅ Về danh sách tầng",
+        "color": "gray"
+      },
+      "action": {
+        "type": "run_command",
+        "command": "/trigger matu_menu"
+      }
+    }
+  ]
+}

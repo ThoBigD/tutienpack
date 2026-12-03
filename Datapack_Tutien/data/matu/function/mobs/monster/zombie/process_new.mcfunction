@@ -1,4 +1,4 @@
-﻿# tag @s add matu_processed
+# tag @s add matu_processed
 
 execute if score global matu_zombie_random matches 150..195 run tag @s add tier1
 # execute if entity @s[tag=tier1] run data merge entity @s {CustomName:[{"text":"Ma Thi","color":"red"}],Health:50,Tags:["tier1"],attributes:[{id:"minecraft:max_health",base:50f}],DrownedConversionTime:-1,DeathLootTable:"matu:entities/mathi"}

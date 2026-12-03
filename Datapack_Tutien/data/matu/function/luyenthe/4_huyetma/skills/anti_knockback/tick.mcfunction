@@ -1,0 +1,1 @@
+attribute @s knockback_resistance base set 99999

@@ -1,0 +1,68 @@
+{
+  "type": "multi_action",
+  "title": {
+    "text": "TẦNG 2 — KỸ NĂNG CHỦ ĐỘNG",
+    "color": "dark_red",
+    "bold": true
+  },
+  "columns": 1,
+  "can_close_with_escape": true,
+  "actions": [
+    {
+      "id": "ngukiem",
+      "label": {
+        "text": "Huyết Ngự Kiếm",
+        "color": "red",
+        "bold": true
+      },
+      "width": 360
+    },
+    {
+      "id": "toggle_ngukiem",
+      "label": {
+        "text": "[ ĐANG TẮT",
+        "color": "red",
+        "bold": true
+      },
+      "width": 360,
+      "action": {
+        "type": "run_command",
+        "command": "/trigger toggle_ngukiem"
+      }
+    },
+    {
+      "id": "bocpha",
+      "label": {
+        "text": "Huyết Ma Bộc Phá",
+        "color": "gold",
+        "bold": true
+      },
+      "width": 360
+    },
+    {
+      "id": "toggle_bocpha",
+      "label": {
+        "text": "[ ĐANG TẮT",
+        "color": "red",
+        "bold": true
+      },
+      "width": 360,
+      "action": {
+        "type": "run_command",
+        "command": "/trigger toggle_bocpha"
+      }
+    },
+    {
+      "id": "back",
+      "label": {
+        "text": "⬅ Về danh sách tầng",
+        "color": "gray"
+      },
+      "width": 360,
+      "action": {
+        "type": "run_command",
+        "command": "/trigger matu_menu"
+      }
+    }
+  ]
+}

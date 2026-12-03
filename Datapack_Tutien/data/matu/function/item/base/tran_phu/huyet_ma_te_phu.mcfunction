@@ -1,0 +1,4 @@
+# ==================== ITEM: HUYẾT MA TẾ PHÙ ====================
+# Phù chú cấm kỵ dùng để cử hành Đại Pháp Huyết Tế đột phá Luyện Thể Tầng 4 (Huyết Ma)
+
+give @s paper[custom_name=[{"text":"Huyết Ma Tế Phù","bold":true,"italic":false,"color":"dark_red"}],lore=[[{"text":"Phù chú cấm kỵ dùng để cử hành Đại Pháp Huyết Tế.","color":"dark_red","italic":false}],[{"text":"Tự thân hiến máu tẩy tủy, gánh chịu phản phệ cực độ.","color":"gray","italic":false}],[{"text":"Sinh linh xung quanh trong trận sẽ chia sẻ bớt phản phệ.","color":"gold","italic":true}],[{"text":"Yêu cầu: Luyện Thể Tầng 3 (300 Ma Khí). Chuột phải kích hoạt.","color":"dark_gray","italic":false}]],food={nutrition:0,saturation:0,can_always_eat:1b},consumable={consume_seconds:10000,animation:none},custom_data={matu:{item_type:"tran_phu",id:"huyet_ma_te_phu"}}] 1

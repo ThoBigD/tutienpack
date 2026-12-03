@@ -1,0 +1,2 @@
+execute if score @s matu_huyette_timer matches 1.. run scoreboard players remove @s matu_huyette_timer 1
+execute if score @s matu_huyette_timer matches ..0 if entity @s[tag=matu_huyette_active] run function matu:luyenthe/7_diama/huyet_te/complete

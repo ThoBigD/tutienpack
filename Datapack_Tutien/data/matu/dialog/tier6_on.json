@@ -1,0 +1,46 @@
+{
+  "type": "multi_action",
+  "title": {
+    "text": "TẦNG 6 — KỸ NĂNG CHỦ ĐỘNG",
+    "color": "red",
+    "bold": true
+  },
+  "columns": 1,
+  "can_close_with_escape": true,
+  "actions": [
+    {
+      "id": "dash",
+      "label": {
+        "text": "Dash",
+        "color": "red",
+        "bold": true
+      },
+      "width": 360
+    },
+    {
+      "id": "toggle_dash",
+      "label": {
+        "text": "[ ĐANG BẬT",
+        "color": "green",
+        "bold": true
+      },
+      "width": 360,
+      "action": {
+        "type": "run_command",
+        "command": "/trigger toggle_dash"
+      }
+    },
+    {
+      "id": "back",
+      "label": {
+        "text": "⬅ Về danh sách tầng",
+        "color": "gray"
+      },
+      "width": 360,
+      "action": {
+        "type": "run_command",
+        "command": "/trigger matu_menu"
+      }
+    }
+  ]
+}

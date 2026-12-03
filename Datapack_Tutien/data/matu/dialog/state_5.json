@@ -1,0 +1,64 @@
+{
+  "type": "multi_action",
+  "title": {
+    "text": "KỸ NĂNG CHỦ ĐỘNG LUYỆN THỂ",
+    "color": "dark_red",
+    "bold": true
+  },
+  "columns": 1,
+  "can_close_with_escape": true,
+  "actions": [
+    {
+      "id": "tier2",
+      "label": {
+        "text": "Tầng 2 — Ngự Kiếm / Bộc Phá",
+        "color": "red",
+        "bold": true
+      },
+      "width": 360,
+      "action": {
+        "type": "run_command",
+        "command": "/trigger matu_open_tier2"
+      }
+    },
+    {
+      "id": "tier6",
+      "label": {
+        "text": "Tầng 6 — Dash",
+        "color": "dark_red",
+        "bold": true
+      },
+      "width": 360,
+      "action": {
+        "type": "run_command",
+        "command": "/trigger matu_open_tier6"
+      }
+    },
+    {
+      "id": "tier7",
+      "label": {
+        "text": "Tầng 7 — Huyết Tế",
+        "color": "dark_purple",
+        "bold": true
+      },
+      "width": 360,
+      "action": {
+        "type": "run_command",
+        "command": "/trigger matu_open_tier7"
+      }
+    },
+    {
+      "id": "status",
+      "label": {
+        "text": "Bảng Trạng Thái",
+        "color": "aqua",
+        "bold": true
+      },
+      "width": 360,
+      "action": {
+        "type": "run_command",
+        "command": "/trigger matu_status"
+      }
+    }
+  ]
+}

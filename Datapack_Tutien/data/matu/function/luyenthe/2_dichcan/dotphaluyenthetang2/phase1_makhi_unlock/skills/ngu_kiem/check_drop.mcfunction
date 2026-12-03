@@ -20,8 +20,8 @@ tag @s remove is_a_sword
 # 4. Đánh dấu thanh kiếm này để chuyển giao dữ liệu an toàn
 tag @s add matu_current_dropped_sword
 
-# 5. Kích hoạt kỹ năng cho người chơi vừa ném kiếm ở cự ly gần nhất (chỉ kích hoạt nếu đã đột phá Tà Huyết Đan)
-execute as @p[distance=..2,tag=tahuyetdan_eat] at @s run function matu:luyenthe/2_dichcan/dotphaluyenthetang2/phase1_makhi_unlock/skills/ngu_kiem/trigger_drop
+# 5. Kích hoạt kỹ năng cho người chơi vừa ném kiếm ở cự ly gần nhất (chỉ kích hoạt nếu đã đột phá Tà Huyết Đan và không tắt kỹ năng)
+execute as @p[distance=..2,tag=tahuyetdan_eat,tag=!matu_off_ngukiem] at @s run function matu:luyenthe/2_dichcan/dotphaluyenthetang2/phase1_makhi_unlock/skills/ngu_kiem/trigger_drop
 
 # 6. Xóa tag đánh dấu tạm thời nếu vật phẩm không bị tiêu hủy
 tag @s remove matu_current_dropped_sword

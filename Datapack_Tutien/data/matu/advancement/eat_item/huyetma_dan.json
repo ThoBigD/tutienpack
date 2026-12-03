@@ -1,0 +1,22 @@
+{
+  "criteria": {
+    "eat_huyet_ma_dan": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "minecraft:paper",
+          "components": {
+            "minecraft:custom_data": {
+              "matu": {
+                "id": "huyet_ma_dan_t4"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "matu:alchemy/consume_huyet_ma_dan"
+  }
+}

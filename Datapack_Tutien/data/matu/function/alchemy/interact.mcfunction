@@ -1,0 +1,2 @@
+execute unless entity @s[tag=MaTu,tag=luyenthe3,tag=!luyenthe4,tag=!luyenthe5,tag=!luyenthe6,tag=!luyenthe7,tag=!luyenthe8,tag=!luyenthe9] run tellraw @s ["",{"text":"[Lò Luyện Đan Ma Tu] ","color":"dark_red","bold":true},{"text":"Cần đạt Luyện Thể Tầng 3 và có 300 Ma Khí để sơ chế đan dược đột phá.","color":"red"}]
+execute if entity @s[tag=MaTu,tag=luyenthe3,tag=!luyenthe4,tag=!luyenthe5,tag=!luyenthe6,tag=!luyenthe7,tag=!luyenthe8,tag=!luyenthe9] run function matu:alchemy/start

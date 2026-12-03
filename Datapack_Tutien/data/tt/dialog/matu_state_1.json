@@ -1,0 +1,240 @@
+{
+  "type": "multi_action",
+  "title": {
+    "text": "BẢNG KỸ NĂNG MA TU",
+    "color": "dark_red",
+    "bold": true
+  },
+  "columns": 2,
+  "can_close_with_escape": true,
+  "actions": [
+    {
+      "id": "btn_ngukiem",
+      "label": {
+        "text": "Huyết Ngự Kiếm",
+        "color": "red",
+        "bold": true
+      },
+      "width": 140,
+      "tooltip": [
+        {
+          "text": "Huyết Ngự Kiếm\n",
+          "color": "red",
+          "bold": true
+        },
+        {
+          "text": "Loại: ",
+          "color": "gray"
+        },
+        {
+          "text": "Chủ động / Tầm xa\n",
+          "color": "white"
+        },
+        {
+          "text": "--------------------\n",
+          "color": "dark_gray"
+        },
+        {
+          "text": "- ",
+          "color": "dark_red"
+        },
+        {
+          "text": "Ném kiếm (Phím Q) để phóng phi kiếm truy sát.\n",
+          "color": "gray"
+        },
+        {
+          "text": "- ",
+          "color": "dark_red"
+        },
+        {
+          "text": "Chém trúng địch hút máu và truyền ",
+          "color": "gray"
+        },
+        {
+          "text": "+2 Ma Khí",
+          "color": "dark_purple"
+        },
+        {
+          "text": ".\n",
+          "color": "gray"
+        },
+        {
+          "text": "--------------------\n",
+          "color": "dark_gray"
+        },
+        {
+          "text": "Yêu cầu: ",
+          "color": "aqua"
+        },
+        {
+          "text": "Tà Huyết Phá Chướng Đan",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "id": "btn_toggle_ngukiem",
+      "label": {
+        "text": "[ TẮT ]",
+        "color": "red",
+        "bold": true
+      },
+      "width": 140,
+      "action": {
+        "type": "run_command",
+        "command": "/trigger toggle_ngukiem"
+      }
+    },
+    {
+      "id": "btn_bocpha",
+      "label": {
+        "text": "Huyết Ma Bộc Phá",
+        "color": "gold",
+        "bold": true
+      },
+      "width": 140,
+      "tooltip": [
+        {
+          "text": "Huyết Ma Bộc Phá\n",
+          "color": "gold",
+          "bold": true
+        },
+        {
+          "text": "Loại: ",
+          "color": "gray"
+        },
+        {
+          "text": "Chủ động / Diện rộng (AoE)\n",
+          "color": "white"
+        },
+        {
+          "text": "--------------------\n",
+          "color": "dark_gray"
+        },
+        {
+          "text": "- ",
+          "color": "dark_red"
+        },
+        {
+          "text": "Nhấn Shift (Ngồi) để kích hoạt huyết vụ nổ.\n",
+          "color": "gray"
+        },
+        {
+          "text": "- ",
+          "color": "dark_red"
+        },
+        {
+          "text": "Hất tung mục tiêu và gây sát thương diện rộng.\n",
+          "color": "gray"
+        },
+        {
+          "text": "--------------------\n",
+          "color": "dark_gray"
+        },
+        {
+          "text": "Yêu cầu: ",
+          "color": "aqua"
+        },
+        {
+          "text": "Hoán Cốt Đoạt Tủy Đan",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "id": "btn_toggle_bocpha",
+      "label": {
+        "text": "[ BẬT ]",
+        "color": "green",
+        "bold": true
+      },
+      "width": 140,
+      "action": {
+        "type": "run_command",
+        "command": "/trigger toggle_bocpha"
+      }
+    },
+    {
+      "id": "btn_hapthu",
+      "label": {
+        "text": "Tà Huyết Hấp Thu",
+        "color": "dark_purple",
+        "bold": true
+      },
+      "width": 140,
+      "tooltip": [
+        {
+          "text": "Tà Huyết Hấp Thu\n",
+          "color": "dark_purple",
+          "bold": true
+        },
+        {
+          "text": "Loại: ",
+          "color": "gray"
+        },
+        {
+          "text": "Nội tại / Tự động kích hoạt\n",
+          "color": "white"
+        },
+        {
+          "text": "--------------------\n",
+          "color": "dark_gray"
+        },
+        {
+          "text": "- ",
+          "color": "dark_red"
+        },
+        {
+          "text": "Mỗi 2.5 giây tự động rút sinh lực 2 sinh vật gần kề.\n",
+          "color": "gray"
+        },
+        {
+          "text": "- ",
+          "color": "dark_red"
+        },
+        {
+          "text": "Hồi phục Ma Khí cho bản thân.\n",
+          "color": "gray"
+        },
+        {
+          "text": "--------------------\n",
+          "color": "dark_gray"
+        },
+        {
+          "text": "Yêu cầu: ",
+          "color": "aqua"
+        },
+        {
+          "text": "Tà Huyết Phá Chướng Đan",
+          "color": "yellow"
+        }
+      ]
+    },
+    {
+      "id": "btn_toggle_hapthu",
+      "label": {
+        "text": "[ BẬT ]",
+        "color": "green",
+        "bold": true
+      },
+      "width": 140,
+      "action": {
+        "type": "run_command",
+        "command": "/trigger toggle_hapthu"
+      }
+    },
+    {
+      "id": "btn_status",
+      "label": {
+        "text": "Bảng Trạng Thái",
+        "color": "aqua",
+        "bold": true
+      },
+      "width": 282,
+      "action": {
+        "type": "run_command",
+        "command": "/trigger matu_status"
+      }
+    }
+  ]
+}

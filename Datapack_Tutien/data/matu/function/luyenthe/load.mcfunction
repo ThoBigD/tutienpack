@@ -28,3 +28,19 @@ scoreboard objectives add MaTu_Battle dummy
 scoreboard objectives add MaTu_Ngukiem_Sec dummy "Ma Tu: Ngu Kiem Cooldown (Sec)"
 scoreboard objectives add MaTu_BocPha_Sec dummy "Ma Tu: Boc Pha Cooldown (Sec)"
 
+## Cương Bi
+function matu:luyenthe/1_cuongbi/load
+## Dịch Cân
+function matu:luyenthe/2_dichcan/load
+## Đoạn Cốt
+function matu:luyenthe/3_doancot/load
+## Huyết Ma
+function matu:luyenthe/4_huyetma/load
+## Ma Giáp
+function matu:luyenthe/5_magiap/load
+## Sát Thần
+function matu:luyenthe/6_satthan/load
+## Địa Ma
+function matu:luyenthe/7_diama/load
+## Thiên Ma
+function matu:luyenthe/8_thienma/load

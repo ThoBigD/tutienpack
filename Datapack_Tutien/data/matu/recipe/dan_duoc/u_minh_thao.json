@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": ["minecraft:nether_wart", "minecraft:soul_sand", "minecraft:spider_eye"],
+  "result": {
+    "id": "minecraft:paper",
+    "count": 1,
+    "components": {
+      "minecraft:custom_name": {"text":"U Minh Thảo","color":"dark_purple","italic":false},
+      "minecraft:lore": [{"text":"Dược liệu cho lò luyện đan Ma Tu.","color":"gray","italic":false}],
+      "minecraft:custom_data": {"matu":{"item_type":"alchemy_material","id":"u_minh_thao"}}
+    }
+  }
+}

@@ -1,0 +1,1 @@
+$effect give @s minecraft:absorption 2 $(amp) true

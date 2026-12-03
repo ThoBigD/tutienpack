@@ -1,0 +1,2 @@
+execute unless predicate matu:is_sneaking run tag @s remove matu_tech_shift_latched
+execute if predicate matu:is_sneaking unless entity @s[tag=matu_tech_shift_latched] run function matu:luyenthe/6_satthan/active/shift
